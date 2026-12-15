@@ -24,9 +24,9 @@ Var izmantot arī `python main.py`, ja komanda `python` palaiž Python 3.11. Pap
 
 ## Kā darbojas K1
 
-- [main.py](main.py) glabā paraugus sarakstā `PARAUGI`. Katra parauga vārdnīcā ir tēma, prasme, šablons, formulas ID, ierobežojumi, oriģinālie skaitļi un sagatavotie komplekti.
-- `main()` izveido sesijas vārdnīcu vienu reizi pirms izvēlnes cikla. Tāpēc aktīvā izvēle saglabājas, kad izvēlne parādās atkārtoti.
-- `izveleties_paraugu()` numurē rindas no 1. Ievadīto tekstu salīdzina ar saraksta numuriem. Pirmās rindas indekss Python sarakstā ir 0, tāpēc no izvēlētā numura atņem 1.
+- [dati.py](dati.py) glabā paraugus sarakstā `PARAUGI`. Katra parauga vārdnīcā ir tēma, prasme, šablons, formulas ID, ierobežojumi, oriģinālie skaitļi un sagatavotie komplekti.
+- Failā [main.py](main.py) funkcija `main()` izveido sesijas vārdnīcu vienu reizi pirms izvēlnes cikla. Tāpēc aktīvā izvēle saglabājas, kad izvēlne parādās atkārtoti.
+- `izveleties_paraugu()` numurē rindas no 1. Vārdnīcā `rindas` katram redzamajam numuram atbilst viens paraugs. Piemēram, `rindas["1"]` dod 2023. gada paraugu. Ja numura vārdnīcā nav, programma parāda kļūdas paziņojumu.
 - `derigs_paraugs()` sameklē gadu, daļu un uzdevuma numuru vietējā avotu tabulā. Tā pārbauda prasmes aprakstu, formulas atbilstību un šablona laukus. Piemēram, procentu uzdevumam vajag gan `{a}`, gan `{b}`. PDF saites lietotājs var atvērt patstāvīgi.
 - Kļūdas gadījumā `return` pārtrauc K1 pirms sesijas maiņas. Pēc sekmīgas pārbaudes saglabā izvēlēto paraugu un iztukšo uzdevumu un atbilžu sarakstus. Tas attiecas arī uz atkārtotu tās pašas rindas izvēli.
 
